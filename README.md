@@ -21,6 +21,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 
 | Problem | Description |
 |---|---|
+| [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
 | [ELU Activation](https://www.tensortonic.com/problems/elu-activation?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply the ELU activation element-wise, retaining positive inputs and exponentially transforming negative values. |
 | [Implement GELU Activation (Gaussian Error Linear Unit)](https://www.tensortonic.com/problems/gelu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the exact Gaussian Error Linear Unit activation element-wise with the erf function, with the formula and tests in the browser. |
 | [Implement Leaky ReLU (with α)](https://www.tensortonic.com/problems/leaky-relu?utm_source=github&utm_medium=community&utm_campaign=solutions) | Apply Leaky ReLU element-wise with a configurable negative slope while retaining positive inputs. |
